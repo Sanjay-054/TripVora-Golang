@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Angular build/cache
+.angular/
+dist/
+
+# Go build artifacts
+backend/tripvora
+backend/*.exe
+
+# Environment and local configuration
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
